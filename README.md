@@ -117,10 +117,6 @@ SnowOverlay/
 - [ ] Frame-rate independent animation (delta time)
 - [ ] Remember settings between runs
 
-## 🙏 Inspiration
-
-Inspired by macOS desktop snow apps such as Festivitas.
-
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
@@ -129,6 +125,6 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-Made with ❄️ by **Bittu**. If you like it, give the repo a ⭐
+Made with ❄️ by **SHREYA**. If you like it, give the repo a ⭐
 
 </div>
