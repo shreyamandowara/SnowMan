@@ -27,7 +27,7 @@
 
 ## 📥 Download
 
-1. Open the [latest release](https://github.com/shreyamandowara/SnowOverlay/releases/latest).
+1. Open the [latest release](https://github.com/shreyamandowara/SnowMan/releases/tag/v1.0.0).
 2. Download **`SnowOverlay-Setup.exe`** and run it.
 3. Windows may show **"Unknown publisher"** because the installer isn't code-signed. Click **More info → Run anyway**.
 
